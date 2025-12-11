@@ -1,0 +1,24 @@
+<component name="libraryTable">
+  <library name="Gradle: io.card:android-sdk:5.5.0@aar">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2780fb38d7cf10f3cf59e86c2eef19c7/jetified-android-sdk-5.5.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2780fb38d7cf10f3cf59e86c2eef19c7/jetified-android-sdk-5.5.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2780fb38d7cf10f3cf59e86c2eef19c7/jetified-android-sdk-5.5.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/359105d6dba7667eca2761c934bd617b/jetified-android-sdk-5.5.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/359105d6dba7667eca2761c934bd617b/jetified-android-sdk-5.5.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/359105d6dba7667eca2761c934bd617b/jetified-android-sdk-5.5.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2627bfccc82d78865f07d1fb38eac509/jetified-android-sdk-5.5.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2627bfccc82d78865f07d1fb38eac509/jetified-android-sdk-5.5.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/2627bfccc82d78865f07d1fb38eac509/jetified-android-sdk-5.5.0/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/968a2793a6b7682c6dcb8d125e9455d0/jetified-android-sdk-5.5.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/968a2793a6b7682c6dcb8d125e9455d0/jetified-android-sdk-5.5.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/968a2793a6b7682c6dcb8d125e9455d0/jetified-android-sdk-5.5.0/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.card/android-sdk/5.5.0/bdf4b036bb1d581712804c47c333620595636c37/android-sdk-5.5.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.card/android-sdk/5.5.0/f84374af06f1f833fc5b1d6da66027bee4966113/android-sdk-5.5.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

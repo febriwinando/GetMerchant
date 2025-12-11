@@ -1,0 +1,24 @@
+<component name="libraryTable">
+  <library name="Gradle: io.realm:realm-android-library:7.0.0@aar">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/8b95ad2930c0f0b18bacfff2f774331c/jetified-realm-android-library-7.0.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/8b95ad2930c0f0b18bacfff2f774331c/jetified-realm-android-library-7.0.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/8b95ad2930c0f0b18bacfff2f774331c/jetified-realm-android-library-7.0.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/bd4fbda07c8e9646784ffa30a302c419/jetified-realm-android-library-7.0.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/bd4fbda07c8e9646784ffa30a302c419/jetified-realm-android-library-7.0.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/bd4fbda07c8e9646784ffa30a302c419/jetified-realm-android-library-7.0.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d04e09cc43127675a483e8153976be0c/jetified-realm-android-library-7.0.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d04e09cc43127675a483e8153976be0c/jetified-realm-android-library-7.0.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d04e09cc43127675a483e8153976be0c/jetified-realm-android-library-7.0.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/35db2096da91caeb6dcfd3708a320ade/jetified-realm-android-library-7.0.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/35db2096da91caeb6dcfd3708a320ade/jetified-realm-android-library-7.0.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/35db2096da91caeb6dcfd3708a320ade/jetified-realm-android-library-7.0.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.realm/realm-android-library/7.0.0/738cbc8ecd03789520928463a0428b19c05f3b52/realm-android-library-7.0.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.realm/realm-android-library/7.0.0/d190bf6fc289ce54b0a26e3458922b9efa3061ff/realm-android-library-7.0.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

@@ -1,0 +1,24 @@
+<component name="libraryTable">
+  <library name="Gradle: com.wdullaer:materialdatetimepicker:3.2.0@aar">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/59fe4e3bdc94e3a95802075fc1014266/jetified-materialdatetimepicker-3.2.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/59fe4e3bdc94e3a95802075fc1014266/jetified-materialdatetimepicker-3.2.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/59fe4e3bdc94e3a95802075fc1014266/jetified-materialdatetimepicker-3.2.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/5e6d33fe87de51346e2442cae42004b5/jetified-materialdatetimepicker-3.2.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/5e6d33fe87de51346e2442cae42004b5/jetified-materialdatetimepicker-3.2.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/5e6d33fe87de51346e2442cae42004b5/jetified-materialdatetimepicker-3.2.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/88af314d88b6fad97bc693c22372f65d/jetified-materialdatetimepicker-3.2.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/88af314d88b6fad97bc693c22372f65d/jetified-materialdatetimepicker-3.2.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/88af314d88b6fad97bc693c22372f65d/jetified-materialdatetimepicker-3.2.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/4a3a730622c4eea77fab2be95a30a71b/jetified-materialdatetimepicker-3.2.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/4a3a730622c4eea77fab2be95a30a71b/jetified-materialdatetimepicker-3.2.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/4a3a730622c4eea77fab2be95a30a71b/jetified-materialdatetimepicker-3.2.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.wdullaer/materialdatetimepicker/3.2.0/c3e6cf5f4770dd08698701e177f811c6168da060/materialdatetimepicker-3.2.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.wdullaer/materialdatetimepicker/3.2.0/749bcbdbebb76b4e238f31e87b54cde6d21a21b9/materialdatetimepicker-3.2.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

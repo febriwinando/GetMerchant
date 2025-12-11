@@ -1,0 +1,30 @@
+<component name="libraryTable">
+  <library name="Gradle: com.makeramen:roundedimageview:2.2.1@aar">
+    <ANNOTATIONS>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/612f6a4019dcf6564164843aa12949b2/jetified-roundedimageview-2.2.1/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/a17c5b8b593a2ba035041b640a5b89e3/jetified-roundedimageview-2.2.1/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/ab005a37502b9670dc701daac2bf3ad4/jetified-roundedimageview-2.2.1/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d3b5ae50a33568b0dfb96c4796739824/jetified-roundedimageview-2.2.1/annotations.zip!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/612f6a4019dcf6564164843aa12949b2/jetified-roundedimageview-2.2.1/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/612f6a4019dcf6564164843aa12949b2/jetified-roundedimageview-2.2.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/612f6a4019dcf6564164843aa12949b2/jetified-roundedimageview-2.2.1/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/a17c5b8b593a2ba035041b640a5b89e3/jetified-roundedimageview-2.2.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/a17c5b8b593a2ba035041b640a5b89e3/jetified-roundedimageview-2.2.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/a17c5b8b593a2ba035041b640a5b89e3/jetified-roundedimageview-2.2.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/ab005a37502b9670dc701daac2bf3ad4/jetified-roundedimageview-2.2.1/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/ab005a37502b9670dc701daac2bf3ad4/jetified-roundedimageview-2.2.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/ab005a37502b9670dc701daac2bf3ad4/jetified-roundedimageview-2.2.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d3b5ae50a33568b0dfb96c4796739824/jetified-roundedimageview-2.2.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d3b5ae50a33568b0dfb96c4796739824/jetified-roundedimageview-2.2.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d3b5ae50a33568b0dfb96c4796739824/jetified-roundedimageview-2.2.1/res" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.makeramen/roundedimageview/2.2.1/c8822b14ed4c7a80eff05b7b3fb4faccfb2a011d/roundedimageview-2.2.1-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.makeramen/roundedimageview/2.2.1/2c1561f7ebb7d1cae5389f6779b4936ee40e4f80/roundedimageview-2.2.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

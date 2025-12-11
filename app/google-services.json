@@ -1,0 +1,379 @@
+{
+  "project_info": {
+    "project_number": "1049439580982",
+    "firebase_url": "https://mymutrans.firebaseio.com",
+    "project_id": "mymutrans",
+    "storage_bucket": "mymutrans.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:9d16031ea57057813bf997",
+        "android_client_info": {
+          "package_name": "id.mutrans.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:a86809871e8d12383bf997",
+        "android_client_info": {
+          "package_name": "id.mutrans.mitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:32d284eba94c57423bf997",
+        "android_client_info": {
+          "package_name": "id.mutrans.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:3838b1b1d4499c0f3bf997",
+        "android_client_info": {
+          "package_name": "id.mymutrans.driber"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-svm48hcm5564k0hmbjgcdcatda5nou7r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.mymutrans.driber",
+            "certificate_hash": "97405b41d27f935f1040f046eabebb4584701eb6"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:501a917f8f472fec3bf997",
+        "android_client_info": {
+          "package_name": "id.mymutrans.mitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-2mrs00h8v4i58djbvt827a6plq6bakqe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.mymutrans.mitra",
+            "certificate_hash": "fd862e5a45af553650a3f8038b8d0a2f6527473d"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:2d458232295d75e83bf997",
+        "android_client_info": {
+          "package_name": "id.mymutrans.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-4v6ptuves8i196nr1buhnhj8keftbfh6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.mymutrans.user",
+            "certificate_hash": "29f8357ac4b001b3e271d592e1ff0da79c70d911"
+          }
+        },
+        {
+          "client_id": "1049439580982-qp0h6v8odgh2vs5qvru5r6titmnlqfq3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.mymutrans.user",
+            "certificate_hash": "204be9e27588e47b04a0d6819901191ea3541313"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:9fa66819d33e665a3bf997",
+        "android_client_info": {
+          "package_name": "mutrans.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-995oi314jnjcebrvsh8pe366tqsqn9bv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.customer",
+            "certificate_hash": "4585ab93c0495f793ff8818b7ebdc14e9012d0d4"
+          }
+        },
+        {
+          "client_id": "1049439580982-ug7hh19iligpllpq373btgfronjejh69.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.customer",
+            "certificate_hash": "204be9e27588e47b04a0d6819901191ea3541313"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:6b754b9bb3fde57d3bf997",
+        "android_client_info": {
+          "package_name": "mutrans.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-5hlpo9m8h2ucv2gqshftcod00kjqor6f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.driver",
+            "certificate_hash": "06a082bf915e3e2ebcd6d3665b2ceb248b4caba8"
+          }
+        },
+        {
+          "client_id": "1049439580982-f6qct4ckn075t8041ldbf7veehltql7n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.driver",
+            "certificate_hash": "97405b41d27f935f1040f046eabebb4584701eb6"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049439580982:android:19f9d8cdf519b2eb3bf997",
+        "android_client_info": {
+          "package_name": "mutrans.merchant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049439580982-m5bh3t9o62iqv040ri29pvsgt1sklk58.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.merchant",
+            "certificate_hash": "5ae5aee04c9999e154c8fd420f42be960832f74e"
+          }
+        },
+        {
+          "client_id": "1049439580982-uf0a9k4dfof6v8vv59jpkgeeqsrecapd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mutrans.merchant",
+            "certificate_hash": "fd862e5a45af553650a3f8038b8d0a2f6527473d"
+          }
+        },
+        {
+          "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXv_g0e_BKNrZn9DTOLDNOuGaPjVCJcXQ"
+        },
+        {
+          "current_key": "AIzaSyDVDu1RHhU8CJxfKBJsNqjXB64VVHG9sOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049439580982-1fdit3lf9qlffmplu9qmelif3nhddrjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
